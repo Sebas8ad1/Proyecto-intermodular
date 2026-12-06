@@ -5,7 +5,7 @@ package es.glaux;
  * Lanza la interfaz gráfica de JavaFX definida en MainApp.
  *
  * @author Juan Sebastián Ochoa Diaz
- * @version 1.0
+ * @version 1.3
  */
 public class Main {
 
